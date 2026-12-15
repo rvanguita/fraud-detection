@@ -24,7 +24,7 @@ The `main.ipynb` notebook contains the core code responsible for executing the a
 
 The `src/` directory houses the Python scripts developed throughout the analytical process. These scripts implement functions and classes designed to streamline future analyses by promoting code reusability, graphical standardization, and workflow organization. Each file follows a modular structure to minimize code redundancy and maintain the visual consistency adopted across all project visualizations.
 
-The `data/` directory contains a `.zip` archive with the original raw data, as well as six `.csv` files representing the different turbines analyzed. Lastly, the `requirements.txt` file provides a complete list of libraries and dependencies used in this project, enabling straightforward environment replication.
+The `data/` directory contains `creditcard.parquet`, the full Kaggle dataset (284,807 transactions) in Parquet format, which `main.ipynb` reads directly. Lastly, the `requirements.txt` file provides a complete list of libraries and dependencies used in this project, enabling straightforward environment replication.
 
 
 ## [Data set](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
@@ -33,9 +33,9 @@ The dataset used in this project was obtained from the Kaggle platform, where ad
 
 We deliberately chose not to include these descriptions directly in this `README.md` to keep the content concise and avoid overloading the document. For further details regarding the dataset structure, we recommend referring to the original project page on Kaggle.
 
-The dataset used in this project is not made available in this repository due to its large size. It is recommended to access the data through the original source or request it directly from the author, if necessary.
+A copy of the dataset is included in this repository as `data/creditcard.parquet`; the original CSV is available on the Kaggle page linked above.
 
-The `models/` directory contains the trained models ready for deployment in production, following the structure defined by the training pipeline. The files in this folder have already undergone the full process of preprocessing, training, and validation, and are prepared for use in real-world applications.
+`best_model.h5`, at the repository root, is the best checkpoint saved by the notebook's training run (Keras `ModelCheckpoint`).
 
 
 
