@@ -1,0 +1,43 @@
+[project]
+name = "fraud-detection"
+version = "0.1.0"
+description = "End-to-end credit card fraud detection pipeline with leak-free feature engineering, GBDT benchmarking, Optuna PR-AUC tuning, threshold optimization, and SHAP explainability."
+readme = "README.md"
+authors = [
+    { name = "Rene", email = "renevajr@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "catboost>=1.2.10",
+    "fastparquet>=2026.11.0",
+    "imblearn>=0.0",
+    "joblib>=1.4.0",
+    "jupyter>=1.1.1",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "notebook>=7.7.0",
+    "numpy>=2.5.5",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.14.0",
+    "seaborn>=0.13.2",
+    "shap>=0.54.1",
+    "xgboost>=3.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+fraud-detection = "fraud_detection.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
